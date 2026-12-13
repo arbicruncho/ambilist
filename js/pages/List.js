@@ -91,14 +91,15 @@ export default {
                     <p>
                         Do not use secret routes or bug routes
                     </p>
+                    <div class="special-thanks">
                     <h3>Special Thanks</h3>
-                <ul>
-                        <li>
+                    <div class="special-thanks-container">
+					<p class="type-label-lg">
 						<a
 							href="https://matusinos.itch.io/ambidextro-level-editor"
 						>Ambidextro Level Editor</a> — Tool to create and play kaizo levels
-					</li>
-                       <li>
+					</p>
+					<p class="type-label-lg">
 						<a
 							href="https://github.com/TheShittyList/GDListTemplate"
 						>GD Shitty List Template</a> — Original template of the website
@@ -107,11 +108,10 @@ export default {
 						<a
 							href="https://candylist.vercel.app/"
 						>Candylist</a> — Inspiration to create Ambilist
-					</li>
-                </ul>
-                </div>
-            </div>
-        </main>
+					</p>
+				</div>
+			</div>
+		</div>
     `,
     data: () => ({
         list: [],
