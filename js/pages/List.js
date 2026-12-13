@@ -83,28 +83,30 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        Achieved the record without using hacks (however, FPS bypass is allowed, up to 360fps)
-                    </p>
-                    <p>
-                        Achieved the record on the level that is listed on the site - please check the level ID before you submit a record
+                        Achieved the record without using hacks
                     </p>
                     <p>
                         Have either source audio or clicks/taps in the video. Edited audio only does not count
                     </p>
                     <p>
-                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this
-                    </p>
-                    <p>
-                        The recording must also show the player hit the endwall, or the completion will be invalidated.
-                    </p>
-                    <p>
                         Do not use secret routes or bug routes
                     </p>
+                    <h3>Special Thanks</h3>
                     <p>
-                        Do not use easy modes, only a record of the unmodified level qualifies
-                    </p>
-                    <p>
-                        Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
+                        <p class="type-label-lg">
+						<a
+							href="https://matusinos.itch.io/ambidextro-level-editor"
+						>Ambidextro Level Editor</a> — Tool to create and play kaizo levels
+					</p>
+					    <p class="type-label-lg">
+						<a
+							href="https://github.com/TheShittyList/GDListTemplate"
+						>GD Shitty List Template</a> — Original template of the website
+					    <p class="type-label-lg">
+						<a
+							href="https://candylist.vercel.app/"
+						>Candylist</a> — Inspiration to create Ambilist
+					</p>
                     </p>
                 </div>
             </div>
