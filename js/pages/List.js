@@ -89,10 +89,10 @@ export default {
                         • The video must contain the audio of the game.
                     </p>
                     <p>
-                        • Don't use hacks
+                        • Don't use hacks.
                     </p>
                     <p>
-                        • Do not use bug routes
+                        • Do not use bug routes.
                     </p>
                     <div class="special-thanks">
                     <h3>Special Thanks</h3>
