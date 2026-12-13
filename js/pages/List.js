@@ -103,8 +103,8 @@ export default {
 						<a
 							href="https://github.com/TheShittyList/GDListTemplate"
 						>GD Shitty List Template</a> — Original template of the website
-                    </li>
-					   <li>
+                        </p>
+                        <p class="type-label-lg">
 						<a
 							href="https://candylist.vercel.app/"
 						>Candylist</a> — Inspiration to create Ambilist
