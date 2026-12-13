@@ -83,13 +83,10 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        Achieved the record without using hacks
+                        • Achieved the record without using hacks
                     </p>
                     <p>
-                        Have either source audio or clicks/taps in the video. Edited audio only does not count
-                    </p>
-                    <p>
-                        Do not use secret routes or bug routes
+                        • Do not use secret routes or bug routes
                     </p>
                     <div class="special-thanks">
                     <h3>Special Thanks</h3>
