@@ -83,10 +83,16 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
+                        • To submit your run, record the video, upload it to YouTube and share it on the #records channel of the Discord server.
+                    </p>
+                    <p>
+                        • The video must contain the audio of the game.
+                    </p>
+                    <p>
                         • Don't use hacks
                     </p>
                     <p>
-                        • Do not use secret routes or bug routes
+                        • Do not use bug routes
                     </p>
                     <div class="special-thanks">
                     <h3>Special Thanks</h3>
