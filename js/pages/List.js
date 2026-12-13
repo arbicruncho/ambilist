@@ -83,7 +83,7 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        • Achieved the record without using hacks
+                        • Don't use hacks
                     </p>
                     <p>
                         • Do not use secret routes or bug routes
