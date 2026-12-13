@@ -48,7 +48,6 @@ export default {
                         </li>
                     </ul>
                     <h2>Records</h2>
-                    <p><strong>100%</strong> completions only.</p>
                     <table class="records">
                         <tr v-for="record in level.records" class="record">
                             <td class="user">
