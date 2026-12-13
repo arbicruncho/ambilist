@@ -94,16 +94,19 @@ export default {
 					<p class="type-label-lg">
 						<a
 							href="https://matusinos.itch.io/ambidextro-level-editor"
+                            target="_blank"
 						>Ambidextro Level Editor</a> — Tool to create and play kaizo levels
 					</p>
 					<p class="type-label-lg">
 						<a
 							href="https://github.com/TheShittyList/GDListTemplate"
+                            target="_blank"
 						>GD Shitty List Template</a> — Original template of the website
                         </p>
                         <p class="type-label-lg">
 						<a
 							href="https://candylist.vercel.app/"
+                            target="_blank"
 						>Candylist</a> — Inspiration to create Ambilist
 					</p>
 				</div>
