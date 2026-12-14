@@ -92,7 +92,7 @@ export default {
                         • Don't use hacks.
                     </p>
                     <p>
-                        • Do not use bug routes.
+                        • Don't use bug routes.
                     </p>
                     <div class="special-thanks">
                     <h3>Special Thanks</h3>
