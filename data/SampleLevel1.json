@@ -1,12 +1,12 @@
 {
     "name": "SampleLevel1",
-    "creators": ["Alva Majo"],
-    "verifier": "Alva Majo",
+    "creators": ["placeholder"],
+    "verifier": "placeholder",
     "verification": "https://youtu.be/e9fw2JSfEKo",
-    "percentToQualify": 56,
+    "percentToQualify": 100,
     "records": [
         {
-            "user": "arbicruncho",
+            "user": "placeholder",
             "link": "https://youtu.be/e9fw2JSfEKo"
         }
     ]
